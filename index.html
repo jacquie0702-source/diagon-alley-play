@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#202421"><meta name="description" content="收下入学信，坐上骑士巴士，走进对角巷，挑选属于你的第一支魔杖。"><title>对角巷 · 开学前一天</title>
+<link rel="stylesheet" href="style.css?v=street-plan-3">
+<link rel="stylesheet" href="magic.css">
+<link rel="stylesheet" href="inkmap.css">
+<link rel="stylesheet" href="threshold.css">
+<link rel="preload" as="image" href="post.webp">
+<link rel="stylesheet" href="letter.css?v=hall-69">
+<link rel="stylesheet" href="market.css?v=salon-75">
+<link rel="stylesheet" href="enrol.css?v=hall-69">
+<link rel="stylesheet" href="journey.css">
+<style>
+#place .alley-script{font:400 clamp(46px,5.25vw,78px)/1.14 "Edwardian Script ITC","Snell Roundhand","Kunstler Script","Monotype Corsiva",cursive;letter-spacing:0;color:#ffebbb}
+</style>
+
+<main id="stage" aria-label="对角巷三维街景"></main>
+<header><div class="crest">D<span>✦</span>A</div><div><strong>DIAGON ALLEY</strong><small>街区漫游</small></div></header>
+<nav><button id="light" title="切换时段" aria-pressed="false">☼ <span>黄昏</span></button><button id="snow" title="切换雪景" aria-pressed="false">❄ 雪景</button><label id="snowctl" hidden><span>小</span><input id="snowSize" type="range" min="1" max="100" value="60" aria-label="雪量"><span>大</span></label><button id="overview" aria-pressed="false">俯瞰街区</button><button id="atlas">⌖ 街区地图</button></nav>
+<div id="loading" role="status">正在打开对角巷…</div>
+<section id="place"><div class="rule"></div><small id="district">LONDON</small><h1 id="title" class="alley-script">Diagon Alley</h1><p id="detail">穿过酒吧后院石墙，沿鹅卵石主街走向古灵阁</p></section>
+<footer><span>拖动环顾</span><i></i><span>W A S D 或方向键行走</span><i></i><button id="home">回到伦敦 ↺</button></footer>
+<div id="touch"><button data-move="w">↑</button><div><button data-move="a">←</button><button data-move="s">↓</button><button data-move="d">→</button></div></div>
+<dialog id="map" aria-labelledby="mapTitle">
+ <div class="folio">
+  <div class="binding">
+   <div class="locator"><span>你在这里</span><b id="mapHere"></b></div>
+   <div class="cartouche"><h2 id="mapTitle">对角巷活点地图</h2><span>DIAGON ALLEY</span></div>
+   <div class="tabs"><button id="walkMap" aria-pressed="false">沿街找</button><button id="listing" aria-expanded="false" aria-controls="directory">店铺索引</button><button id="close" aria-label="关闭地图" autofocus>×</button></div>
+  </div>
+  <div id="plan"></div>
+  <div id="directory" hidden></div>
+  <div class="mapnote"><span id="mapHint"></span></div>
+ </div>
+</dialog>
+<div id="wizard" hidden>
+  <button id="footGuide" hidden aria-label="结束沿街引路"><i>↑</i><span></span>　×</button>
+  <button id="knock" aria-live="polite" hidden></button>
+  <div id="modes"><button id="manual">按键施法</button><button id="spoken">施法提示</button></div>
+  <div id="voiceControls" hidden><button id="listen"></button><select id="lang" aria-label="念咒语言"><option value="zh">中文</option><option value="en">English</option></select></div>
+  <div id="aim"></div><div id="target"></div><div id="message" role="status"></div>
+  <div id="tools"><button id="practice">魔杖店练习台</button><button id="tour">下个道具</button><button id="resetProps">重置道具</button></div>
+  <div id="casting"><button id="tome" title="打开咒语书 (B)" aria-label="打开咒语书"></button><button id="cast"></button></div>
+</div>
+<dialog id="book" aria-label="实用咒语书">
+  <div id="volume">
+    <section id="contents"><small>THE BOOK OF CHARMS</small><h2>实用咒语书</h2><div id="indexList"></div><em>Vol. I &nbsp; · &nbsp; Diagon Alley</em></section>
+    <section id="leaf"></section>
+    <button id="shut" aria-label="合上咒语书">×</button>
+  </div>
+</dialog>
+<div id="admission" hidden></div>
+<div id="itinerary" hidden>
+ <button id="trunk" type="button" title="我的旅行箱"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 7V4q0-1 1-1h6q1 0 1 1v3M6 7v13M18 7v13M2 12h20M11 11v3h2v-3"/><rect x="2" y="7" width="20" height="13" rx="2"/></svg> 旅行箱 <span id="purse"></span></button>
+ <button id="commissions" type="button" hidden>委托簿</button>
+ <button id="wishRoute" type="button" hidden></button>
+ <button id="cupRoute" type="button" hidden></button>
+ <button id="route" type="button"></button>
+ <button id="counter" type="button" hidden></button>
+ <button id="fitting" type="button" hidden>试衣台 · 换一件</button>
+</div>
+<script type="module" src="viewer.js?v=journey-86"></script>
+</html>
+

@@ -1,0 +1,14 @@
+#wizard #footGuide{position:absolute;top:24%;left:50%;transform:translateX(-50%);font:16px SimSun,serif;color:#ffdf9e;border:1px solid #b18c52;background:#102320ed;padding:7px 14px;box-shadow:0 4px 16px #0007;white-space:nowrap;cursor:pointer}
+#wizard #footGuide[hidden],.overhead #footGuide{display:none}
+#footGuide i{font:24px Georgia;display:inline-block;margin-right:10px;vertical-align:middle}
+#map #walkMap{font-size:15px;border:1px solid #805024;padding:6px 9px;white-space:nowrap}
+#map #walkMap[aria-pressed=true]{background:#5f321e;color:#ffebc4}
+#itinerary #wishRoute,#itinerary #cupRoute{color:#ffd98d;background:#17312bea;font-size:14px}
+.mr-actions:has([data-act=wish]){gap:6px;flex-wrap:wrap}
+.mr-actions:has([data-act=wish]) .mr-act{font-size:15px;letter-spacing:0;white-space:normal;flex:1 1 98px;padding-inline:4px}
+.mr-show .spine{touch-action:none;cursor:grab;user-select:none}
+.mr-show .spine:active{cursor:grabbing}
+.spine:after{content:'';position:absolute;left:20%;bottom:20%;height:2px;width:calc(var(--stroke,0%)*.6);background:#f9d082;box-shadow:0 0 8px #ffc65f}
+.job-page .repair{margin-block:6px}
+#wizard #target{max-width:90vw;letter-spacing:.04em;font-size:15px}
+@media(max-width:800px){#map #walkMap{font-size:13px;padding:4px}#map .tabs{gap:6px}#wizard #target{white-space:normal;text-align:center}}

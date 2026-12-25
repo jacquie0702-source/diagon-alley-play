@@ -1,0 +1,215 @@
+/* Gringotts pays the shopkeepers' orders out of their own stock. */
+.mr-screen button.mr-purse{
+ padding:4px 5px 4px 8px;font-size:14px;color:#ffe1a2;
+ border:1px solid #dabb7361;border-radius:18px;background:#0717145e;gap:4px
+}
+.mr-purse span{background:#eccd89;color:#382710;border-radius:13px;padding:.13em .55em;font-size:12px}
+.mr-screen .mr-jobs{
+ --line:#c4a16285;--cream:#ffedc5;
+ margin:auto;padding:6px;width:min(94vw,560px);max-height:95dvh;border:1px solid #e4c68b;
+ color:var(--cream);background:linear-gradient(150deg,#23453c,#0e2624 52%,#071b19);
+ box-shadow:0 22px 90px #000a,0 0 0 3px #201911,0 0 0 4px #ad8f5a;
+ font:16px/1.5 Georgia,"Songti SC","SimSun",serif;overflow:auto;
+ overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#a89159 #122825
+}
+.mr-jobs::backdrop{background:#020908d9;backdrop-filter:blur(5px)}
+.job-page{
+ border:1px solid var(--line);padding:clamp(14px,3vw,24px);display:grid;gap:13px;
+ background:linear-gradient(135deg,#e5c680 6px,transparent 7px),linear-gradient(225deg,#e5c680 6px,transparent 7px),
+ linear-gradient(45deg,#e5c680 6px,transparent 7px),linear-gradient(315deg,#e5c680 6px,transparent 7px)
+}
+.job-head,.job-foot,.job-balance{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.job-head small{display:block;font:11px/1.5 Georgia;letter-spacing:.19em;color:#efc880}
+.job-head h2{margin:3px 0 0;font:500 clamp(22px,5vw,29px)/1.3 Georgia,"Songti SC","SimSun",serif;letter-spacing:.12em}
+.mr-jobs .job-close{width:39px;height:39px;padding:0;border:1px solid var(--line);border-radius:50%;font:26px/1 Georgia;color:#e1bb78}
+.job-balance{
+ border-block:1px solid var(--line);padding:8px 1px;font-size:14px;line-height:1.4;color:#f1d59c
+}
+.job-balance span:first-child{white-space:nowrap}
+.job-balance span+span{text-align:right}
+.mr-jobs .job-intro,.job-response{margin:0;color:#e9ddbf;font-size:15px;line-height:1.6}
+.job-desks{display:grid;gap:10px}
+.mr-jobs .job-desks button{
+ display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:13px;align-items:center;
+ padding:7px 15px 7px 7px;text-align:left;color:#fae2b2;border:1px solid var(--line);
+ background:linear-gradient(102deg,#040f0c,#102923 70%,#61513455);
+ box-shadow:inset 0 0 0 3px #0d1e19,0 4px 12px #0002
+}
+.job-desks .mr-still{width:100%;border:1px solid #94794e55}
+.job-desks b{display:block;font-size:19px;font-weight:500;letter-spacing:.08em}
+.job-desks small{display:block;font-size:13px;color:#d2c5a8;margin-top:3px}
+.job-desks em{display:flex;align-items:center;font:normal 16px Georgia,"SimSun",serif;color:#f8ce7b;white-space:nowrap}
+.job-desks em .mr-coin{margin-left:3px}
+.mr-jobs .job-desks button:hover,.mr-jobs .job-cards button:hover:not(:disabled){border-color:#ffe2aa}
+.job-foot{font-size:14px;color:#f8d38d}
+.mr-jobs .job-foot button{
+ padding:8px 16px;color:#37220d;background:linear-gradient(110deg,#cb9f5d,#f6dca2,#d7af70);
+ border:1px solid #ebc782;outline:1px solid #77512f;outline-offset:-4px;white-space:nowrap
+}
+.job-ticket{
+ display:grid;gap:3px;text-align:center;align-content:center;color:#382612;
+ padding:11px 12px;min-height:83px;background:linear-gradient(115deg,#d6b47e,#fff1cc 46%,#ebd2a2);
+ outline:1px solid #976e3f91;outline-offset:-5px;box-shadow:inset 0 0 18px #8e5c2b29,0 4px 14px #0003
+}
+.job-ticket small,.job-ticket span{font-size:14px;color:#6d4921}
+.job-ticket b{font-weight:600;font-size:18px;text-wrap:balance}
+.job-paid b{color:#215037;font-size:20px}
+.job-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.mr-jobs .job-cards button{
+ display:grid;justify-items:center;grid-template-rows:auto 1fr;align-items:center;
+ min-width:0;padding:6px;gap:4px;font-size:14px;line-height:1.35;position:relative;
+ color:#fae8c5;border:1px solid #ad92585c;background:#01110fe0
+}
+.job-cards .mr-still{width:min(100%,13dvh,107px)}
+.job-cards span{text-wrap:balance}
+.mr-jobs .job-cards button:disabled{border-color:#8abf86;opacity:1;color:#c5d9c0}
+.mr-jobs .job-cards button:disabled svg{opacity:.47}
+.job-cards i{
+ position:absolute;right:6px;top:6px;border-radius:50%;border:1px solid #d8ca80;
+ background:#21533d;font:18px/26px Georgia;color:#ffefb5;width:28px;height:28px
+}
+.mr-jobs .job-cards button.job-miss{border-color:#de8a66}
+.job-desks small span{white-space:nowrap}
+.job-response{text-align:center;color:#f5dba0;font-size:14px;text-wrap:balance}
+@media(max-width:930px){
+ .mr-screen button.mr-purse{font-size:13px;padding:4px;gap:2px}
+ .mr-title:has(button.mr-purse){gap:6px}
+}
+@media(max-width:530px),(max-height:680px){
+ .job-page{gap:9px;padding:12px}
+ .job-desks{gap:7px}
+ .job-head small{letter-spacing:.12em;font-size:10px}
+ .mr-jobs .job-desks button{grid-template-columns:min(16vw,62px) minmax(0,1fr) auto;padding:5px 8px 5px 5px;gap:8px}
+ .job-desks b,.job-ticket b{font-size:16px}
+ .job-desks em,.job-foot,.job-ticket small,.job-ticket span,.job-response,.mr-jobs .job-intro,.job-balance{font-size:13px}
+ .job-desks small{font-size:12px;line-height:1.35}
+ .mr-jobs .job-foot button{padding:7px 12px}
+ .job-ticket{min-height:70px;padding:8px 10px}
+ .job-cards{gap:4px}
+ .mr-jobs .job-cards button{font-size:13px;padding:4px}
+ .job-cards .mr-still{width:min(100%,11dvh,97px)}
+}
+@media(max-width:365px){
+ .job-balance{font-size:12px;gap:4px}
+ .job-balance span+span{text-wrap:balance}
+ .job-balance .mr-coin{display:none}
+ .job-ticket small{font-size:12px;letter-spacing:0}
+ .job-desks em svg{display:none}
+ .mr-jobs .job-cards button{font-size:12px}
+ .job-page{padding:10px;gap:7px}
+ .job-foot{font-size:12px}
+ .mr-screen button.mr-purse{font-size:12px}
+ .mr-screen .mr-purse span{padding:.1em .4em}
+ .mr-title:has(button.mr-purse) .mr-mini{letter-spacing:.05em}
+ .mr-ledger .mr-actions:has([data-act=jobs]) .mr-act{font-size:13px}
+}
+@media(orientation:landscape) and (max-height:535px){
+ .mr-screen .mr-jobs{width:min(96vw,807px)}
+ .job-page{gap:6px;padding:9px 13px}
+ .job-head h2{font-size:20px}
+ .job-head small{display:none}
+ .job-head .job-close{width:29px;height:29px}
+ .job-balance{padding:3px 0}
+ .job-desks{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .mr-jobs .job-desks button{grid-template-columns:1fr;justify-items:center;gap:3px;text-align:center;padding:6px}
+ .job-desks .mr-still{width:15dvh}
+ .job-desks b{font-size:15px}
+ .job-desks small{display:none}
+ .job-cards{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .job-cards .mr-still{width:min(100%,15dvh)}
+ .mr-jobs .job-cards button{font-size:12px}
+ .job-ticket{min-height:0;display:flex;gap:10px;align-items:center;justify-content:center}
+ .job-ticket b{font-size:14px}
+ .job-ticket small{white-space:nowrap}
+ .mr-jobs .job-foot button{padding:5px 12px}
+}
+
+/* Gilt index dividers and individual order slips. */
+#itinerary #commissions{
+ color:#ffe4a7;border-color:#c2a065;
+ background:linear-gradient(105deg,#522b29,#372120 75%);
+}
+#itinerary #commissions:before{content:'✦';color:#e0b769;font-size:.82em}
+#itinerary #fitting{background:linear-gradient(100deg,#481f32,#371d2e);color:#fddfb5}
+.job-tabs,.job-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.mr-jobs .job-tabs button{
+ font-size:15px;line-height:1.4;letter-spacing:.08em;padding:8px 2px;color:#edd4a0;
+ border-bottom:2px solid #9b805657;background:#04161355
+}
+.mr-jobs .job-tabs button[aria-pressed=true]{color:#332616;background:linear-gradient(110deg,#d7b274,#f9dea5);border-color:#ffdf9b}
+.mr-jobs .job-ribbon{
+ width:100%;color:#ffe0aa;background:#5e322e;border:1px solid #b78954;
+ text-align:center;font:14px/1.5 "Songti SC",serif;padding:7px 4px
+}
+.job-routes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mr-jobs .job-routes button{
+ display:flex;align-items:center;gap:9px;min-width:0;padding:8px;color:#fce6bd;
+ background:linear-gradient(110deg,#061816,#183730);text-align:left;
+ border:1px solid var(--line);box-shadow:inset 0 0 0 3px #071a1666
+}
+.job-routes .mr-still,.job-routes .fg-thumb{width:min(6vw,63px);flex:none}
+.job-routes b{font-weight:500;display:block;font-size:16px;line-height:1.4;text-wrap:balance}
+.job-routes small{display:block;font-size:13px;color:#f0c688;margin-top:4px;white-space:nowrap}
+.mr-jobs .job-routes button:hover{border-color:#ffdc98;background-color:#456042}
+.job-letter{
+ --rule:#9168385c;position:relative;color:#402511;box-shadow:inset 0 0 22px #7b4e213d,0 5px 13px #080f0c59;
+ border:1px solid #ddb671;outline:1px solid #8968389e;outline-offset:-6px;
+ padding:19px 23px;background:linear-gradient(119deg,#e1c48a,#fff0cb 57%,#e9ca96)
+}
+.job-letter h3{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0;font-size:21px;font-weight:600}
+.job-letter h3 small{font-weight:500;font-size:15px;color:#783525;white-space:nowrap}
+.job-letter p{margin:10px 0 0;line-height:1.7;font-size:16px;text-wrap:pretty}
+.job-letter ol{padding:0;margin:12px 0 3px;list-style:none;border-top:1px solid var(--rule)}
+.job-letter li{font-size:15px;padding:6px;border-bottom:1px solid var(--rule)}
+.job-letter [aria-current]{font-weight:600;background:#99653424;color:#70271b}
+.job-letter li:has(~ [aria-current]){color:#456342}
+.job-log li{display:flex;gap:12px;align-items:center}
+.job-log li small{min-width:4.6em}
+.job-log li b{margin-left:auto;color:#215337}
+.mr-jobs .job-steps button:first-child{background:transparent;color:#efd193;outline:none;border-color:#957b51}
+.mr-jobs .job-steps button[data-drop]{background:#692f23;color:#ffe8c6}
+.mr-ledger:has([data-act=deliver]) .mr-details p{color:#f0d297}
+.mr-ledger:has([data-act=deliver]) .mr-mini{color:#ffe6ae}
+.mr-ledger:has(.job-proof) .mr-details{justify-content:center}
+.job-proof{width:min(100%,380px);margin:10px auto 0;padding:15px 17px}
+.job-proof ol{margin:6px 0}
+.job-proof li{font-size:14px;padding:4px 52px 4px 0}
+.job-proof b{position:absolute;right:16px;top:35%;padding:7px 3px;color:#8a2818;border:3px double currentColor;transform:rotate(-12deg);font-size:18px}
+@media(max-height:740px),(max-width:720px) and (orientation:portrait){
+ .job-proof{padding:8px 12px;margin-top:3px}
+ .job-proof li{font-size:12px;padding-block:2px}
+ .job-proof strong{display:none}
+ .job-proof b{font-size:15px;top:23%}
+}
+@media(max-width:530px){
+ .job-routes{gap:6px}
+ .mr-jobs .job-routes button{flex-direction:column;justify-content:start;text-align:center;gap:5px;padding:6px 0}
+ .job-routes .mr-still{width:min(15vw,8dvh)}
+ .job-routes b{font-size:14px}
+ .job-routes small{font-size:12px;margin-top:1px}
+ .mr-jobs .job-tabs button{font-size:13px;letter-spacing:0}
+ .job-letter{padding:14px}
+ .job-letter h3{font-size:17px}
+ .job-letter p,.job-letter h3 small,.job-letter li{font-size:14px}
+ .job-letter ol{margin:8px 0}
+ .mr-jobs .job-steps{flex-wrap:wrap}
+ .mr-jobs .job-steps button{padding:8px}
+ .mr-jobs .job-ribbon{font-size:13px}
+}
+@media(max-width:380px){
+ .mr-jobs .job-steps button{font-size:12px}
+ .job-routes b{font-size:13px}
+ .job-letter p,.job-letter li,.job-letter h3 small{font-size:13px}
+ .job-letter h3{font-size:15px}
+}
+@media(orientation:landscape) and (max-height:535px){
+ .job-routes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .mr-jobs .job-routes button{padding:4px}
+ .job-routes b{font-size:14px}
+ .job-routes small{font-size:12px}
+ .job-letter{padding:11px 15px}
+ .job-letter p,.job-letter li{font-size:13px}
+ .job-letter ol{display:flex;flex-wrap:wrap}
+ .job-letter p,.job-letter ol{margin:4px 0}
+ .mr-jobs .job-tabs button{padding:4px}
+}

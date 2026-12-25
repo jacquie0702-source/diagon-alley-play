@@ -1,0 +1,73 @@
+
+.owl-post {position:absolute;inset:0;isolation:isolate;overflow:hidden;background:#080f15;color:#ffedc7;font:18px/1.5 Georgia,"Songti SC","STSong","SimSun",serif}
+.owl-post [hidden]{display:none!important}
+.owl-set,.owl-scroll{position:absolute;inset:0}
+.owl-set{background:radial-gradient(ellipse 36% 39% at 50% 33%,#020a14a6,transparent),linear-gradient(#0001,#0000 50%,#02091260),url(./study.webp) center/cover no-repeat}
+.owl-scroll{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b18f5f transparent}
+.owl-content{min-height:100%;display:grid;justify-items:center;align-content:safe center;padding:24px 0}
+.owl-post button,.owl-post input{font:inherit;border-radius:0;box-sizing:border-box}
+.owl-dust{position:absolute;height:3px;width:3px;background:#fff3bb;border-radius:50%;box-shadow:0 0 7px 2px #ebaa51;animation:mote-rise 8s ease-in-out infinite;opacity:0}
+@keyframes mote-rise{0%,100%{opacity:0}43%{opacity:.69}to{transform:translate(26px,-130px)}}
+.owl-open,.owl-mail{display:grid;justify-items:center;gap:clamp(22px,4.7vh,50px);animation:post-arrive .75s ease-out}
+.owl-mail{padding-top:10vh}
+@keyframes post-arrive{from{opacity:0;transform:translateY(20px)}}
+.owl-address{text-align:center;text-shadow:0 2px 12px #000,0 2px 32px #010918}
+.owl-address h2{margin:7px 0 0;font-size:clamp(32px,min(4.2vw,6.5vh),58px);font-weight:500;letter-spacing:.18em;text-indent:.18em;color:#ffedcd}
+.owl-label{display:flex;align-items:center;justify-content:center;gap:1.1em;letter-spacing:.36em;text-indent:.36em;text-transform:uppercase;color:#f0cd90;font:14px Georgia,serif}
+.owl-label::before,.owl-label::after{content:"";display:block;width:5.5em;height:7px;background:linear-gradient(45deg,transparent 23%,currentColor 25% 75%,transparent 77%) right center/6px 6px no-repeat,linear-gradient(90deg,transparent,currentColor) left center/96% 1px no-repeat}
+.owl-label::after{transform:rotate(180deg)}
+.owl-packet{display:block;position:relative;width:clamp(310px,min(53vw,80vh),710px);max-width:92vw;aspect-ratio:1698/926;transform:rotate(-3deg)}
+.owl-packet img{width:100%;display:block;filter:drop-shadow(2px 9px 5px #0009) drop-shadow(0 14px 18px #01070a99)}
+.owl-packet label{display:flex;position:absolute;inset:77% 17% 5%;color:#422a1a;justify-content:center;align-items:center;gap:4%;font:clamp(15px,1.72vw,23px) "Palatino Linotype","Songti SC","STSong","SimSun",serif;white-space:nowrap}
+.owl-name{position:relative;width:67%;min-width:0}
+.owl-packet input{width:100%;display:block;padding:.21em .1em;text-align:center;border:0;border-bottom:1px solid #8a684a9c;background:none;color:#301f16;letter-spacing:.1em}
+.owl-name>span{position:absolute;inset:0;display:grid;place-items:center;color:#735438;letter-spacing:.1em;pointer-events:none}
+.owl-name input:not(:placeholder-shown)+span,.owl-name input:focus+span{visibility:hidden}
+.owl-packet input:focus{outline:none;border-color:#652510;background:linear-gradient(transparent,#fef6ce99)}
+.owl-wax{position:absolute;inset:40% 40% 23%;border:0;background:none;border-radius:50%!important}
+.owl-wax:hover{box-shadow:0 0 20px #ffae4877}
+.owl-wax:focus-visible{outline:2px solid #d9a246}
+.owl-gold,.owl-back{min-height:50px;padding:11px 26px;letter-spacing:.12em;cursor:pointer;border:1px solid #e8c185;background:linear-gradient(105deg,#11292c,#223e3a,#10292d);color:#ffe5ae;box-shadow:inset 0 0 0 3px #0b1b20,inset 0 0 0 4px #bd975f8c,0 6px 20px #0009;text-shadow:0 2px 4px #000;transition:filter .25s,transform .25s}
+.owl-gold::after,.owl-gold::before{content:"✦";font-size:.7em;margin:0 1.4em;color:#e7ba72;vertical-align:.13em}
+.owl-gold:hover{transform:translateY(-2px)}
+.owl-back{background:#0a131bd9;box-shadow:none;color:#fae9c6;border-color:#c2a57088;padding:10px 15px}
+.owl-open{width:min(92vw,660px);gap:20px;animation-duration:.5s}
+.owl-letter{position:relative;width:100%;background:linear-gradient(100deg,#95581a27,transparent 22%,transparent 83%,#95581a16),linear-gradient(178deg,#fff5e4 33%,#ecd7b8 33.4%,#fffbf0 34%,#fff7e9 67%,#f4e7d0 67.4%,#fffef5 68%),var(--owl-linen);background-blend-mode:multiply;box-shadow:0 10px 48px #02090ede,inset 0 0 35px #7d4b1f33;outline:1px solid #ab865988;outline-offset:-12px;padding:30px 9% 26px;color:#3c2c20;font-size:clamp(16px,2.1vh,19px);line-height:1.85;letter-spacing:.035em}
+.owl-letter .owl-crest{display:block;width:clamp(62px,10vh,88px);margin:0 auto;mix-blend-mode:multiply;filter:grayscale(1) sepia(.4) contrast(1.26)}
+.owl-letter h2{outline:none;text-align:center;font-size:1.6em;letter-spacing:.12em;margin:.15em 0;font-weight:600;color:#193c35;line-height:1.45}
+.owl-letter .owl-label{color:#835522;margin-bottom:1.35em;font-size:.85em;font-family:inherit}
+.owl-salutation b{color:#174339;overflow-wrap:anywhere;margin:0 .25em}
+.owl-letter p{margin:.48em 0;text-indent:2em;text-align:justify}
+.owl-letter strong{display:inline;font:inherit;font-weight:bold;letter-spacing:inherit;color:#184338}
+.owl-sign{text-align:right;font:1.05em "Palatino Linotype","Songti SC","STSong","SimSun",serif;margin:1em 0}
+.owl-gift{display:flex;gap:22px;align-items:center;justify-content:center;border-top:1px solid #865b2c55;padding-top:.8em;font-size:.76em;color:#724924}
+.owl-key{width:94px;transform:rotate(-12deg);filter:drop-shadow(1px 3px 2px #30130055)}
+.owl-gift b{display:block;font-size:1.23em;letter-spacing:.11em;color:#412913}
+.owl-actions{display:flex;align-items:stretch;gap:12px;font-size:16px;max-width:100%}
+.owl-actions .owl-gold::before,.owl-actions .owl-gold::after{display:none}
+@media(max-aspect-ratio:13/10){
+ .owl-set{background:linear-gradient(transparent 23%,#02081050 44%,#0001 72%),url(./study-tall.webp) center 26%/cover no-repeat}
+ .owl-mail{padding-top:min(30vh,42vw);gap:clamp(22px,4vh,38px)}
+ .owl-packet{width:min(79vw,64vh,650px)}
+ .owl-address h2{font-size:clamp(30px,6.3vw,48px)}
+ .owl-packet label{font-size:clamp(16px,3.3vw,23px)}
+}
+@media(max-width:560px){
+ .owl-content{padding:16px 0 max(16px,env(safe-area-inset-bottom))}
+ .owl-mail{padding-top:31vh}
+ .owl-packet{width:min(92vw,62vh)}
+ .owl-label{font-size:11px}
+ .owl-letter{font-size:16px;line-height:1.72;padding:23px 7%}
+ .owl-letter .owl-crest{width:54px}.owl-letter h2{font-size:1.32em}
+ .owl-letter .owl-label{font-size:13px;margin-bottom:1em}
+ .owl-letter .owl-label::before,.owl-letter .owl-label::after{width:3em}
+ .owl-open{gap:14px}.owl-actions{gap:8px;font-size:14px}
+ .owl-actions button{min-height:44px;padding:10px 11px;letter-spacing:0}
+}
+@media(max-height:550px){
+ .owl-mail{gap:12px;padding-top:0}
+ .owl-packet{width:max(280px,75vh)}.owl-address h2{font-size:26px}
+ .owl-label{font-size:10px}.owl-content{padding:12px 0}
+ .owl-mail .owl-gold{min-height:38px;font-size:15px;padding:8px 18px}
+}
+@media(prefers-reduced-motion:reduce){.owl-dust,.owl-mail,.owl-open{animation:none}}

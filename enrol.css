@@ -1,0 +1,12 @@
+#admission[hidden],#itinerary[hidden],#itinerary [hidden],body.in-admission>:is(header,nav,footer,#touch,#loading,#place,#wizard,#itinerary),.before-arch :is(#practice,#tour,#atlas,#overview),.overhead #itinerary{display:none!important}
+#admission{position:fixed;inset:0;z-index:300}
+#admission .platform{display:grid;place-content:center;text-align:center;width:100%;height:100%;background:radial-gradient(ellipse at 50% 55%,#3b344f,#0f1020 78%);color:#ffe5ae;letter-spacing:.18em}
+.platform b{font-size:50px;animation:platform-glint 1.8s ease-in-out infinite alternate}
+@keyframes platform-glint{to{opacity:.44;transform:scale(.72)}}
+#itinerary{position:fixed;z-index:5;left:30px;top:93px;display:flex;flex-direction:column;align-items:flex-start;gap:7px;pointer-events:none}
+#itinerary button{pointer-events:auto;display:flex;align-items:center;gap:9px;color:#ffe1a4;background:linear-gradient(117deg,#231e1df5,#1b2427e8);border:1px solid #af905b;border-radius:4px;box-shadow:inset 0 0 0 3px #211f1a,inset 0 0 0 4px #86725080,0 4px 14px #130e0a42;padding:10px 15px;font:15px "STSong","SimSun",serif;letter-spacing:.05em;cursor:pointer;transition:filter .18s}
+#itinerary #route{font-size:14px;border-color:#bb9b5d94;padding:10px 14px;color:#ffe9bd}
+#itinerary #counter{font-weight:bold;background:linear-gradient(#f2dd9c,#c89f54);color:#3c220f;border-color:#f5dca3;box-shadow:inset 0 0 0 2px #dcbb75,inset 0 0 0 3px #87632f,0 3px 8px #0004}
+#itinerary button:hover,#itinerary button:focus-visible{filter:brightness(1.24)}
+#itinerary #purse{border-left:1px solid #ad915e77; padding-left:11px;font-size:14px;color:#efc878}
+@media(max-width:900px){#itinerary{top:113px;left:14px;gap:4px}#itinerary button,#itinerary #route{font-size:13px;padding:8px 11px}}

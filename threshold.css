@@ -1,0 +1,17 @@
+#wizard #knock{
+ position:absolute;left:50%;bottom:119px;transform:translateX(-50%);display:flex;
+ align-items:center;gap:.78em;white-space:nowrap;padding:10px 19px;z-index:2;
+ background:linear-gradient(110deg,#302418f5,#151918fa);color:#ffe4a9;
+ border:1px solid #cfab6b;box-shadow:0 5px 24px #0d07059e,inset 0 0 0 3px #19150e,inset 0 0 0 4px #b193504d;
+ border-radius:4px;font:16px "Songti SC","SimSun",serif;letter-spacing:.09em;
+ touch-action:manipulation;cursor:pointer
+}
+#wizard #knock:hover{border-color:#ffdc91;background:#342a1d}
+#knock i{color:#ffca6b;text-shadow:0 0 8px #ffbf30;font:23px Georgia}
+#knock span{font:bold 16px Georgia;color:#ffe2a8}
+#knock small{font-size:13px;color:#e2cb9e;letter-spacing:.05em;border-left:1px solid #a8894d80;padding-left:1em}
+#wizard:has(#knock:not([hidden])) #message{display:none}
+@media(max-width:780px),(max-height:550px){
+ #wizard #knock{bottom:auto;top:67%;font-size:14px;padding:6px 14px}
+ #knock small{display:none}
+}

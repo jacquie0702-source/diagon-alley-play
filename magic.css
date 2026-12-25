@@ -1,0 +1,72 @@
+[hidden],.overhead #wizard{display:none!important}
+#wizard{--ink:#171816ed;--gold:#f6d79b;position:fixed;inset:0;pointer-events:none;z-index:2;color:#f7eac9}
+#wizard button,#wizard select{pointer-events:auto;background:none;border:0}
+#wizard button:hover{color:#ffe6a3}
+#modes,#casting,#voiceControls,#tools,#message,#target{position:absolute;display:flex;align-items:center}
+#modes,#casting,#voiceControls,#tools{background:linear-gradient(130deg,#262920f5,#131719f2);border:1px solid #b7965c;border-radius:4px;box-shadow:0 3px 16px #110a0490,inset 0 0 0 3px #151411,inset 0 0 0 4px #aa894744;padding:5px}
+#modes,#casting,#voiceControls,#message,#target{left:50%;transform:translateX(-50%);white-space:nowrap}
+#modes{top:24px;font-size:14px}
+#modes button{padding:8px 19px;letter-spacing:.1em}
+#modes [aria-pressed=true]{background:linear-gradient(115deg,#a7834a,#f5da99,#b89252);color:#2a1e13}
+#voiceControls{top:79px;font:13px system-ui}
+#voiceControls select{color:#e2c386;border-left:1px solid #c5a46d66;padding:4px}
+#voiceControls option{background:#24221c}
+#voiceControls button{padding:5px 13px}
+#voiceControls .live{color:#8dedbd}
+#casting{bottom:27px;padding:9px 10px}
+#casting button{display:flex;align-items:center;gap:12px;padding:4px 15px;letter-spacing:.09em;font-size:16px}
+#casting svg{width:34px;height:34px;color:var(--gold)}
+#casting b{font:12px Georgia,serif;border:1px solid #d0b37888;padding:4px 6px;border-radius:3px;color:var(--gold)}
+#casting small{display:block;font:italic 13px Georgia;letter-spacing:.03em;margin-top:3px;color:#daba86}
+#casting #cast{border-left:1px solid #c5985c66;text-align:left;min-width:207px;justify-content:space-between}
+#tools{right:30px;bottom:30px;font-size:13px}
+#tools button{padding:7px 13px}
+#tools button+button{border-left:1px solid #b7965c66}
+#aim{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(45deg);width:12px;height:12px;box-shadow:0 0 3px #000,inset 0 0 3px #000;border:1px solid #fff9;transition:.2s}
+#aim.locked{width:19px;height:19px;border-color:#ffdb85;box-shadow:0 0 7px #ffc549,inset 0 0 7px #ffce71}
+#aim:after{content:'';position:absolute;inset:0;margin:auto;width:3px;height:3px;background:white}
+#target,#message{background:linear-gradient(90deg,transparent,#140e09c9 14%,#140e09da 86%,transparent);padding:7px 34px;text-shadow:0 1px 4px #220d00}
+#target{top:calc(50% + 23px);font-size:13px;letter-spacing:.16em}
+#message{bottom:17%;font-size:16px;color:#ffe3a2}
+#target:empty,#message:empty{display:none}
+#place{bottom:85px;max-width:31vw}
+#place h1{font-size:clamp(21px,2.1vw,38px)}
+#detail{font-size:12px}
+footer{border:none;right:auto;bottom:29px;gap:10px}
+#book{width:min(96vw,143vh,1180px);max-width:none;max-height:none;padding:0;overflow:visible;background:none;border:none;box-shadow:none;outline:none;color:#4f2b18;container-type:inline-size}
+#book::backdrop{background:radial-gradient(#23190785,#0a0908da);backdrop-filter:blur(6px)}
+#volume{position:relative;aspect-ratio:1.5;background:url(assets/grimoire.png) center/100% 100%;clip-path:polygon(.8% 1%,99% 1%,99.2% 94%,53.4% 94%,53.4% 99.4%,51.5% 97%,49.1% 99.4%,49.1% 94%,.8% 94%);font:1.58cqw Georgia,'Songti SC','STSong','SimSun',serif}
+#volume section{position:absolute;top:11.5%;bottom:16%;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+#contents{left:10.5%;width:35%}
+#leaf{left:54%;width:35%;transform-origin:left}
+#volume small{font:600 1cqw Georgia;letter-spacing:.23em;color:#884422}
+#volume h2,#volume h3{font-size:3.1cqw;font-weight:600;letter-spacing:.18em;margin:0;text-indent:.18em;color:#572014}
+#volume h3{font-size:2.9cqw}
+#volume button{background:transparent;border:0}
+#volume em{font-size:1.3cqw;color:#874325}
+#indexList{width:100%;height:67%;display:grid;grid-template-rows:repeat(7,1fr)}
+#indexList button{display:flex;align-items:center;gap:1.1cqw;border-bottom:1px solid #965a2559;padding:0 .55cqw}
+#indexList button:hover,#indexList [aria-current=true]{background:linear-gradient(90deg,#b6682514,#aa471631,transparent);color:#941f0d}
+#indexList i{font:1.15cqw Georgia;width:2.3cqw}
+#indexList svg{width:2.55cqw}
+#indexList em{margin-left:auto}
+#volume #leaf>em{font-size:2.12cqw}
+#volume #leaf p{width:89%;font:1.48cqw/1.78 'Songti SC','STSong','SimSun',serif;color:#47260f;margin:0;min-height:7.9cqw}
+.say{font-size:1.43cqw;color:#943a22}
+.seal{width:11.5cqw;aspect-ratio:1;border-radius:50%;border:1px solid #9c632f;outline:1px dashed #985432;outline-offset:-.55cqw;display:grid;place-items:center;background:radial-gradient(#ffebbd66,#ac682117);position:relative;color:#712913}
+.seal:before,.seal:after{content:'✦';position:absolute;left:-2.5cqw;color:#a15b1f}
+.seal:after{right:-2.5cqw;left:auto}
+.seal svg{width:69%;stroke-width:1.1}
+#volume #equip{font-size:1.5cqw;letter-spacing:.16em;border:3px double #dbad6a;background:linear-gradient(120deg,#5a1912,#8b301d,#5e1c12);color:#ffe8ae;padding:.63cqw 2.3cqw;box-shadow:0 .25cqw .4cqw #53270750}
+#flip{font:1.35cqw Georgia}
+#flip button{font-size:2.2cqw;padding:0 1cqw;vertical-align:middle}
+#volume #shut{position:absolute;right:4.5%;top:2.1%;background:#641c12;color:#fce3ad;width:3.5cqw;height:6.5cqw;padding:0 0 1cqw;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);font:2.6cqw Georgia}
+@media(max-width:1100px){footer span,footer i,#detail{display:none}#place{bottom:75px;left:20px}footer{left:20px}#tools{right:17px}header strong{font-size:13px}nav{right:15px}nav button{padding:8px}#modes button{padding:7px 12px}}
+@media(max-width:850px){header,#place{display:none}#modes{left:13px;transform:none;top:14px}nav{top:16px;left:auto;right:10px}#voiceControls{top:66px}#casting{bottom:60px}#tools{bottom:9px}footer{bottom:17px}#message{bottom:32%;font-size:13px;max-width:96vw;white-space:normal}#touch{bottom:145px}}
+@media(max-width:520px){#modes button,nav button{font-size:11px;padding:7px 5px}#casting button{padding:4px 8px;gap:6px}#casting svg{width:23px}#casting #cast{min-width:165px}#casting b{display:none}#book{overflow:auto;max-height:90vh}#volume{width:185%;font-size:2.9cqw}#volume small{font-size:2cqw}#volume h2,#volume h3{font-size:5cqw}#volume em,#volume #leaf p,.say,#volume #equip,#flip{font-size:2.6cqw}#indexList svg{width:5cqw}#volume #leaf>em,#flip button{font-size:4cqw}.seal{width:21cqw}#volume #shut{font-size:5cqw;width:7cqw;height:11cqw}}
+
+@media(max-width:1330px){#modes{left:37%}#voiceControls{left:37%}#tools button{padding:7px 8px}footer span,footer i{display:none}}
+@media(max-width:1150px){#modes,#voiceControls{left:50%}#modes{top:79px}#voiceControls{top:130px}#tools{right:10px;bottom:11px}#casting{bottom:60px}#message{bottom:150px}}
+@media(max-width:850px){#modes{left:14px;top:68px}#voiceControls{left:14px;transform:none;top:117px}#tools{font-size:12px}#place{display:none}}
+@media(max-width:650px){#modes{top:64px}nav{top:12px}#snowctl{top:95px;right:4px}#voiceControls{top:128px}}
+@media(max-width:455px){footer{display:none}#modes{top:55px}#voiceControls{top:100px}#snowctl{top:150px}}

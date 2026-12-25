@@ -1,0 +1,61 @@
+.fg-page {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  text-transform: none;
+  letter-spacing: normal;
+  line-height: 0;
+  user-select: none;
+}
+.fg-page > svg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  filter: drop-shadow(0 5px 7px #08050475);
+}
+.fg-page svg svg { overflow: hidden; }
+.fg-page .fg-number { font: 36px Georgia, "Times New Roman", serif; letter-spacing: 9px; }
+.fg-page .fg-name {
+  font: 600 80px "Songti SC", "STSong", "SimSun", serif;
+  letter-spacing: 9px;
+}
+.fg-page .fg-latin { font: italic 55px Georgia, "Times New Roman", serif; }
+
+.fg-thumb {
+  display: inline-block;
+  position: relative;
+  flex: none;
+  width: var(--fg-size, 3.3rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #dac09a;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #bda279, 0 0 0 3px #1b241f, 0 0 0 4px #bc945f8a;
+}
+.fg-thumb > img {
+  display: block;
+  position: absolute;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  pointer-events: none;
+}
+.fg-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 1px 6px #452a0ab3;
+}
+[aria-pressed=true] .fg-thumb {
+  box-shadow: 0 0 0 1px #ffebba, 0 0 0 3px #614b2b, 0 0 0 4px #eaca8c;
+}
+@media (max-width: 660px), (max-height: 600px) {
+  .fg-thumb { width: var(--fg-size, 2.4rem); }
+}

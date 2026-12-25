@@ -1,0 +1,127 @@
+.wt-stage {
+  --pad: clamp(16px, 3.4vw, 56px);
+  --gold: #eac68a;
+  position: fixed;
+  inset: 0;
+  z-index: 12;
+  isolation: isolate;
+  overflow: hidden;
+  background: #24140e url("./wandshop.webp") center bottom / cover no-repeat;
+  font: 16px/1.5 Georgia, "Songti SC", STSong, SimSun, serif;
+  color: #fff1cf;
+  user-select: none;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  animation: wt-arrive .42s ease-out;
+}
+@keyframes wt-arrive {from {opacity: 0}}
+.wt-stage::before, .wt-stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.wt-stage::before {
+  content: "";
+  background:
+    linear-gradient(180deg, #100909c9, transparent 24%, transparent 76%, #100806c7),
+    radial-gradient(ellipse at 51% 53%, transparent 23%, #170c0726 65%, #0805047a);
+}
+.wt-stage .wt-view {cursor: crosshair}
+.wt-stage .wt-view:active {cursor: grabbing}
+.wt-light {pointer-events: none; mix-blend-mode: screen}
+.wt-caption, .wt-back, .wt-controls {
+  position: absolute;
+  text-shadow: 0 2px 5px #100501, 0 0 20px #130500;
+}
+.wt-caption, .wt-controls {pointer-events: none}
+.wt-caption, .wt-back {top: max(env(safe-area-inset-top), clamp(18px, 4.5vh, 46px))}
+.wt-caption {left: max(var(--pad), env(safe-area-inset-left))}
+.wt-caption small {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 600 11px Georgia, serif;
+  letter-spacing: .25em;
+  color: var(--gold);
+}
+.wt-caption small::after {
+  content: "";
+  width: 56px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
+.wt-caption b {
+  display: inline-block;
+  margin: 6px 16px 0 0;
+  font-size: clamp(24px, 2.5vw, 36px);
+  letter-spacing: .12em;
+  font-weight: 500;
+}
+.wt-caption span {font-size: 14px; color: #ffebc8; letter-spacing: .09em}
+.wt-stage button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: inherit;
+  letter-spacing: .1em;
+  font: inherit;
+  border-radius: 2px;
+  border: 1px solid #d9b680ab;
+  padding: 0 17px;
+  height: 44px;
+  cursor: pointer;
+  background: #100b08ab;
+  pointer-events: auto;
+  transition: background .2s, border-color .2s;
+}
+.wt-stage .wt-back {
+  right: max(var(--pad), env(safe-area-inset-right));
+  font-size: 14px;
+}
+.wt-controls {
+  bottom: max(env(safe-area-inset-bottom), clamp(16px, 3.8vh, 44px));
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  white-space: nowrap;
+  gap: 9px;
+}
+.wt-stage .wt-cast {
+  padding: 0 34px;
+  border-color: #e0b875;
+  background: linear-gradient(110deg, #132b27f5, #21403df5, #10241ff5);
+  box-shadow: inset 0 0 0 3px #0e1d1a, inset 0 0 0 4px #deb67c77, 0 5px 24px #11070294;
+  height: 50px;
+  font-size: 18px;
+  letter-spacing: .18em;
+}
+.wt-cast svg {color: var(--gold)}
+.wt-stage button:hover {border-color: #ffdeb1}
+.wt-stage button:active {transform: translateY(1px)}
+.wt-stage button:focus-visible {outline: 2px solid #ffdf9e; outline-offset: 4px}
+.wt-tip {font: 13px/1.4 system-ui, sans-serif; color: #fbe6c7; letter-spacing: .06em}
+.wt-touch {display: none}
+@media (pointer: coarse) {
+  .wt-touch {display: inline}
+  .wt-keyboard {display: none}
+}
+@media (max-width: 600px) {
+  .wt-caption small {font-size: 10px}
+  .wt-caption b {display: block; margin: 4px 0 0}
+  .wt-caption span {font-size: 12px}
+  .wt-stage .wt-back {padding: 0 10px; gap: 6px; font-size: 13px}
+  .wt-stage .wt-cast {font-size: 16px; height: 46px}
+}
+@media (max-height: 560px) {
+  .wt-caption, .wt-back {top: max(env(safe-area-inset-top), 10px)}
+  .wt-caption b {display: inline-block; font-size: 21px; margin: 2px 12px 0 0}
+  .wt-caption span {font-size: 12px}
+  .wt-caption small {font-size: 9px}
+  .wt-controls {bottom: max(env(safe-area-inset-bottom), 10px); gap: 3px}
+  .wt-stage .wt-cast {height: 38px; font-size: 15px; padding: 0 22px}
+  .wt-tip {font-size: 11px}
+}
+@media (prefers-reduced-motion: reduce) {.wt-stage {animation: none}}
